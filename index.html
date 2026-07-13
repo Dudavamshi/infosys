@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infosys Landing Page</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ffffff;
+}
+
+/* Navigation */
+
+header{
+    background:#ffffff;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.navbar{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    color:#007cc3;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin:0 15px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#007cc3;
+}
+
+.btn{
+    background:#007cc3;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#005b91;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 8%;
+    background:linear-gradient(to right,#f5f9ff,#ffffff);
+}
+
+.hero-content{
+    width:50%;
+}
+
+.hero-content h1{
+    font-size:55px;
+    color:#003b5c;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    color:#555;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+    background:#007cc3;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.hero-btn:hover{
+    background:#005b91;
+}
+
+.hero-image img{
+    width:550px;
+    border-radius:12px;
+}
+
+/* Services */
+
+.services{
+    padding:70px 8%;
+    text-align:center;
+}
+
+.services h2{
+    color:#003b5c;
+    margin-bottom:40px;
+    font-size:36px;
+}
+
+.service-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:300px;
+    padding:30px;
+    border-radius:10px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#007cc3;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#666;
+}
+
+/* About */
+
+.about{
+    background:#007cc3;
+    color:white;
+    padding:80px 8%;
+    text-align:center;
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about p{
+    width:70%;
+    margin:auto;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+/* Footer */
+
+footer{
+    background:#003b5c;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+}
+
+.nav-links{
+    flex-direction:column;
+    margin:20px 0;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-content{
+    width:100%;
+}
+
+.hero-image img{
+    width:100%;
+    margin-top:30px;
+}
+
+.service-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.about p{
+    width:100%;
+}
+
+}
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">INFOSYS</h2>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Industries</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <button class="btn">Get Started</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <h1>Navigate Your Next</h1>
+
+            <p>
+                Empowering businesses through AI, Cloud,
+                Digital Transformation and Innovation.
+            </p>
+
+            <button class="hero-btn">
+                Explore More
+            </button>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Technology">
+        </div>
+
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="card">
+                <h3>Artificial Intelligence</h3>
+                <p>Intelligent solutions for modern enterprises.</p>
+            </div>
+
+            <div class="card">
+                <h3>Cloud Computing</h3>
+                <p>Accelerate digital transformation using cloud.</p>
+            </div>
+
+            <div class="card">
+                <h3>Cyber Security</h3>
+                <p>Protect your organization with advanced security.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about">
+
+        <div class="about-text">
+            <h2>Why Choose Us?</h2>
+
+            <p>
+                We help organizations innovate, transform,
+                and achieve sustainable business growth using
+                cutting-edge technologies.
+            </p>
+
+            <button class="hero-btn">
+                Learn More
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Infosys Inspired Landing Page | Created for Learning Purpose</p>
+
+    </footer>
+
+</body>
+</html>
